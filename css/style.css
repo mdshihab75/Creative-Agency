@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+}
+ul,ol {
+    list-style-type: none;
+}
+/*========== navbar css ===========*/
+.navbar-nav .nav-link {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #181818;
+    padding: 0 25px !important;
+}
+.navbar-nav .nav-link:hover {
+    color: #5956E8;
+}
+.contact-btn a {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #5956E8;
+    padding: 13px 24px;
+    border-radius: 10px;
+}
+.navbar {
+    background-color: #E5E5E5;
+    padding: 35px 0;
+}
+/*========== Banner css ===========*/
+#banner {
+    background-color: #5956E8;
+    padding: 182px 0;
+}
+.banner-left h1 {
+    font-family: "Inter", sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 80px;
+    color: #FFFEFE;
+    padding-bottom: 25px;
+}
+.banner-left p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #FFFFFF;
+    padding-right: 95px;
+    padding-bottom: 43px;
+}
+.banner-left a {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #5956E8;
+    background-color: #FFFFFF;
+    padding: 13px 22px;
+    border-radius: 10px;
+}
+.banner-left a:hover {
+    background-color: burlywood;
+    color: black;
+}
+/*========== Service css ===========*/
+#service {
+    background-color: #FFFFFF;
+    padding: 100px 0;
+}
+.head h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 20px;
+}
+.head p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: rgba(24, 24, 24, 0.7);
+    padding: 0 48px;
+    padding-bottom: 50px;
+}
+.service-item {
+    border: 1px solid #E3E3E3;
+    padding: 63px 48px;
+    border-radius: 10px;
+    transition: all linear .3s;
+}
+.service-item h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 20px;
+    padding-top: 30px;
+}
+.service-item p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: rgba(24, 24, 24, 0.7);
+    padding-right: 30px;
+}
+.service-item .icon {
+    border: 1px solid #5956E8;
+    width: 71px;
+    height: 71px;
+    text-align: center;
+    line-height: 65px;
+    border-radius: 10px;
+    transition: all linear .3s;
+}
+.service-item:hover .icon {
+    background-color: #5956E8;
+}
+.service-item:hover .icon path {
+    fill: #FFFEFE;
+}
+.service-item:hover {
+    box-shadow: 0 6px 35px rgba(0, 0, 0, 0.08);
+}
+.service-main {
+    row-gap: 30px;
+}
+/*================ Portfolio css ===============*/
+#Portfolio {
+    padding-bottom: 100px;
+}
+.port-item img {
+    border-radius: 10px;
+}
+.port-item{
+    overflow: hidden;
+}
+.port-overlay {
+    width: 86%;
+    background-color: #5956E8;
+    bottom: -130px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 25px 0;
+    border-radius: 10px;
+    transition: all linear .3s;
+}
+.port-overlay h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #FFFFFF;
+    padding-bottom: 10px;
+}
+.port-overlay a {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #FFFFFF;
+}
+.port-overlay a i {
+    margin-left: 10px;
+}
+.port-item:hover .port-overlay {
+    bottom: 20px;
+}
+.row-gap {
+    row-gap: 24px;
+}
+/*================ Team css ==============*/
+#team {
+    padding-bottom: 142px;
+}
+.team-item {
+    position: relative;
+}
+.team-item::after {
+    position: absolute;
+    content:"";
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to top, rgba(89, 86, 232, 0.8), rgba(255, 255, 255, 0));
+    width: 100%;
+    height: 40%;
+}
+.team-item img {
+    border-radius: 10px;
+}
+
+.team-overlay {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 8;
+}
+.team-overlay h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #FFFFFF;
+    margin-bottom: 0;
+}
+.team-overlay p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #FFFFFF;
+}
+/*================ Feedback css ==============*/
+#feedback {
+    padding-bottom: 142px;
+}
+#feedback .head p {
+    padding-right: 93px !important;
+}
+.feed-item {
+    border-radius: 10px;
+    padding: 48px;
+    box-shadow: 0 6px 35px rgba(0, 0, 0, 0.08);
+}
+.feed-img {
+    width: 83px;
+    height: 83px;
+    border-radius: 50%;
+    background-color: #E5E5E5;
+    margin-bottom: 30px;
+    overflow: hidden;
+    border: 1px solid transparent;
+}
+.star i {
+    color: #FBBF25;
+}
+.feed-item p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: rgba(24, 24, 24, 0.7);
+    padding-right: 30px;
+    padding-top: 20px;
+}
+.left h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #181818;
+}
+.left h4 {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #5D5D5D;
+}
+.feed-item:hover .feed-img {
+    border: 1px solid #181818;
+}
+/*================ Blog css ==============*/
+#blog {
+    padding-bottom: 100px;
+}
+.blog-item {
+    border: 1px solid #E3E3E3;
+    border-radius: 10px;
+    padding: 17px 19px 46px 19px;
+}
+.blog-item img {
+    border-radius: 10px;
+}
+.dates {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-top: 19px;
+}
+.dates svg {
+    margin-right: 10px;
+}
+.text {
+    padding: 0 16px;
+}
+.text h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #181818;
+    padding-right: 80px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+.text p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #5D5D5D;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+.text a {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #5956E8;
+}
+/*================ Blog css ==============*/
+#footer {
+    padding: 100px 0;
+    background-color: rgba(89, 86, 232, 0.082);
+}
+.footer-item p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #5D5D5D;
+    padding-right: 125px;
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+.social i {
+    width: 42px;
+    height: 42px;
+    background-color: #ffffff;
+    line-height: 42px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+.social i .fa-facebook-f {
+    color: #337FFF;
+}
+.social i .fa-twitter {
+    color: #33CCFF;
+}
+.footer-item2 h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #181818;
+    padding-bottom: 15px;
+}
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+}
+.footer-menu a {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 35px;
+    color: #5D5D5D;
+}
